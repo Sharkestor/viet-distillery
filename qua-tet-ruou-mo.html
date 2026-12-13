@@ -73,7 +73,7 @@
      "name": "Có mua số lượng lớn làm quà doanh nghiệp được không?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Được. Từ 10 chai giá 110.000đ/chai, chuyển khoản trước khi giao, xuất được hóa đơn VAT. Số lượng lớn hơn, anh/chị nhắn Zalo để nhận giá riêng."
+      "text": "Được. Từ 10 chai giá 110.000đ/chai, chuyển khoản trước khi giao, có hóa đơn bán hàng (cần hóa đơn VAT thì nhắn trước để shop kiểm tra). Số lượng lớn hơn, anh/chị nhắn Zalo để nhận giá riêng."
      }
     },
     {
@@ -122,6 +122,7 @@ a{color:var(--clay)}
 .crumb{max-width:980px;margin:0 auto;padding:16px 24px 0;font-size:13px;color:var(--text-muted)}
 .crumb a{color:var(--text-muted)}
 main{max-width:980px;margin:0 auto;padding:8px 24px 48px}
+.hero>*{min-width:0}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:24px 0 36px}
 h1{font-family:var(--serif);font-size:clamp(34px,5vw,52px);line-height:1.12;color:var(--clay-dark);font-weight:600;margin-bottom:16px}
 h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,34px);color:var(--clay-dark);font-weight:600;margin:40px 0 12px;line-height:1.2}
@@ -152,6 +153,7 @@ footer{background:var(--earth);color:rgba(255,255,255,.75);padding:32px 24px;fon
 footer .in{max-width:980px;margin:0 auto}
 footer a{color:#fff}
 .zalo{position:fixed;right:16px;bottom:16px;background:#0068FF;color:#fff;text-decoration:none;padding:12px 18px;border-radius:30px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:50}
+.call{position:fixed;left:16px;bottom:16px;background:#2E7D32;color:#fff;text-decoration:none;padding:12px 18px;border-radius:30px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:50}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.top nav a.hide{display:none}}
 .gifts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:14px 0}
 .gift{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px}
@@ -184,7 +186,7 @@ footer a{color:#fff}
 <body>
 <header class="top">
   <a href="/" class="logo"><img src="/assets/img/logo-emblem.png" alt="Viet Distillery" width="24" height="30">Viet.Distillery</a>
-  <nav aria-label="Menu"><a class="hide" href="/mua-ruou-mo">Mua rượu mơ</a><a class="hide" href="/ban-ruou-mo">Bán rượu mơ</a><a class="hide" href="/#chon-goi">Bảng giá</a><a class="cta" href="/#dat-hang">Đặt hàng →</a></nav>
+  <nav aria-label="Menu"><a class="hide" href="/mua-ruou-mo">Mua rượu mơ</a><a class="hide" href="/ban-ruou-mo">Bán rượu mơ</a><a class="hide" href="/#chon-goi">Bảng giá</a><a class="hide" href="/kien-thuc">Kiến thức</a><a class="cta" href="/#dat-hang">Đặt hàng →</a></nav>
 </header>
 <div class="age">Rượu có cồn, chỉ bán cho người từ 18 tuổi trở lên.</div>
 <div class="crumb"><a href="/">Trang chủ</a> › Quà Tết rượu mơ</div>
@@ -219,6 +221,7 @@ footer a{color:#fff}
 <tr><td>Chưa biết người nhận thích gì</td><td>Bộ 4 vị</td><td>Có đủ ngọt, chua để người nhận tự chọn.</td></tr></tbody></table>
 <h2>Đặt quà thế nào?</h2>
 <ul><li><strong>Chọn bộ quà</strong> ở bảng giá, tick vị muốn lấy.</li><li><strong>Điền thông tin người nhận</strong> và ghi chú nếu muốn kèm túi giấy, thiệp hay lời chúc, rồi bấm đặt. Shop nhắn Zalo hoặc gọi xác nhận.</li><li><strong>Nhận hàng, kiểm tem và chai</strong> rồi mới trả tiền với đơn đến 9 chai; đơn từ 10 chai chuyển khoản trước.</li></ul>
+<div class="note">Cần quà sang hơn để biếu sếp, đối tác? Xem <a href="/hop-qua-tet-ruou-trai-cay">hộp quà Tết chai thủy tinh 500ml</a> (Mơ rừng, Sim rừng, Mận Tây Bắc, Dừa), hộp ngà ánh kim có thiệp, giao hỏa tốc trong TP.HCM.</div>
 <h2>Túi giấy và thiệp</h2>
 <p>Shop có túi giấy và thiệp để anh/chị gửi tặng. Muốn kèm túi, thiệp hay lời chúc, anh/chị ghi chú khi đặt hàng hoặc nhắn <a href="https://zalo.me/0775982251" target="_blank" rel="noopener">Zalo 0775 982 251</a> để shop chuẩn bị.</p>
 <h2>Giao hàng và thanh toán</h2>
@@ -231,17 +234,30 @@ footer a{color:#fff}
 <li><strong>Không pha cồn công nghiệp, không thêm màu, hương liệu, phụ gia.</strong> Màu rượu đến từ trái ngâm nên giữa các lô có thể lệch màu nhẹ.</li>
 <li><strong>Kiểm hàng rồi mới trả tiền</strong> với đơn đến 9 chai. Sai vị, sai số lượng thì trả lại shipper, không mất phí.</li></ul>
 <h2>Câu hỏi thường gặp</h2>
-<details><summary>Rượu mơ làm quà Tết giá bao nhiêu?</summary><p>Bộ 2 chai 258.000đ, bộ 4 vị 516.000đ, bộ 6 chai 714.000đ, từ 10 chai 110.000đ/chai (1.100.000đ cho 10 chai). Giá đã gồm phí giao hàng.</p></details><details><summary>Chọn vị nào làm quà cho người lớn tuổi?</summary><p>Rượu Mơ là vị ngọt dịu, dễ uống nhất. Nếu chưa biết người nhận thích gì, lấy bộ 4 vị để người nhận tự chọn.</p></details><details><summary>Có túi giấy, thiệp để tặng không?</summary><p>Có. Shop có túi giấy và thiệp để anh/chị gửi tặng. Muốn kèm túi, thiệp hay lời chúc, anh/chị ghi chú khi đặt hàng hoặc nhắn Zalo 0775 982 251 để shop chuẩn bị.</p></details><details><summary>Có mua số lượng lớn làm quà doanh nghiệp được không?</summary><p>Được. Từ 10 chai giá 110.000đ/chai, chuyển khoản trước khi giao, xuất được hóa đơn VAT. Số lượng lớn hơn, anh/chị nhắn Zalo để nhận giá riêng.</p></details><details><summary>Phí ship và thời gian nhận hàng thế nào?</summary><p>Free ship toàn quốc, mua 1 chai cũng miễn phí. TP.HCM chốt đơn trước 15h thì nhận ngày mai, sau 15h nhận ngày mốt. Cần gấp có giao hỏa tốc trong ngày tại TP.HCM, phí 30.000đ, chốt trước 18h. Tỉnh khác, kể cả Bình Dương và Bà Rịa - Vũng Tàu, nhận trong 2-3 ngày. Dịp cao điểm Tết nên đặt sớm, shop sẽ báo lại thời gian nhận hàng khi xác nhận đơn.</p></details><details><summary>Có được kiểm hàng trước khi trả tiền không?</summary><p>Có. Đơn đến 9 chai trả tiền khi nhận hàng (COD): anh/chị mở ra xem chai, kiểm tem thuế rồi mới trả cho shipper. Đơn từ 10 chai chuyển khoản trước khi giao.</p></details><details><summary>Có bán cho người dưới 18 tuổi không?</summary><p>Không. Viet Distillery chỉ bán cho người từ 18 tuổi trở lên và có quyền từ chối giao hàng nếu người nhận chưa đủ tuổi.</p></details>
+<details><summary>Rượu mơ làm quà Tết giá bao nhiêu?</summary><p>Bộ 2 chai 258.000đ, bộ 4 vị 516.000đ, bộ 6 chai 714.000đ, từ 10 chai 110.000đ/chai (1.100.000đ cho 10 chai). Giá đã gồm phí giao hàng.</p></details><details><summary>Chọn vị nào làm quà cho người lớn tuổi?</summary><p>Rượu Mơ là vị ngọt dịu, dễ uống nhất. Nếu chưa biết người nhận thích gì, lấy bộ 4 vị để người nhận tự chọn.</p></details><details><summary>Có túi giấy, thiệp để tặng không?</summary><p>Có. Shop có túi giấy và thiệp để anh/chị gửi tặng. Muốn kèm túi, thiệp hay lời chúc, anh/chị ghi chú khi đặt hàng hoặc nhắn Zalo 0775 982 251 để shop chuẩn bị.</p></details><details><summary>Có mua số lượng lớn làm quà doanh nghiệp được không?</summary><p>Được. Từ 10 chai giá 110.000đ/chai, chuyển khoản trước khi giao, có hóa đơn bán hàng (cần hóa đơn VAT thì nhắn trước để shop kiểm tra). Số lượng lớn hơn, anh/chị nhắn Zalo để nhận giá riêng.</p></details><details><summary>Phí ship và thời gian nhận hàng thế nào?</summary><p>Free ship toàn quốc, mua 1 chai cũng miễn phí. TP.HCM chốt đơn trước 15h thì nhận ngày mai, sau 15h nhận ngày mốt. Cần gấp có giao hỏa tốc trong ngày tại TP.HCM, phí 30.000đ, chốt trước 18h. Tỉnh khác, kể cả Bình Dương và Bà Rịa - Vũng Tàu, nhận trong 2-3 ngày. Dịp cao điểm Tết nên đặt sớm, shop sẽ báo lại thời gian nhận hàng khi xác nhận đơn.</p></details><details><summary>Có được kiểm hàng trước khi trả tiền không?</summary><p>Có. Đơn đến 9 chai trả tiền khi nhận hàng (COD): anh/chị mở ra xem chai, kiểm tem thuế rồi mới trả cho shipper. Đơn từ 10 chai chuyển khoản trước khi giao.</p></details><details><summary>Có bán cho người dưới 18 tuổi không?</summary><p>Không. Viet Distillery chỉ bán cho người từ 18 tuổi trở lên và có quyền từ chối giao hàng nếu người nhận chưa đủ tuổi.</p></details>
 <h2>Các loại rượu ngâm khác</h2>
-<div class="cards"><a class="card" href="/ruou-mo-xi-muoi"><img src="/assets/img/ruou-mo-xi-muoi-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Mơ Xí Muội 1 lít"><b>Rượu Mơ Xí Muội</b><span>Chua ngọt rõ vị, pha soda</span></a><a class="card" href="/ruou-man-hau"><img src="/assets/img/ruou-man-hau-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Mận Hậu 1 lít"><b>Rượu Mận Hậu</b><span>Chua thanh, hậu ngọt nhẹ</span></a><a class="card" href="/ruou-dau-tam"><img src="/assets/img/ruou-dau-tam-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Dâu Tằm 1 lít"><b>Rượu Dâu Tằm</b><span>Tím đậm, ngọt đậm hơn Mơ</span></a><a class="card" href="/ruou-men-la"><img src="/assets/img/ruou-men-la-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Men Lá 1 lít"><b>Rượu Men Lá</b><span>Rượu gạo men lá, thơm thảo mộc</span></a></div>
+<div class="cards"><a class="card" href="/ruou-mo-xi-muoi"><img src="/assets/img/ruou-mo-xi-muoi-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Mơ Xí Muội 1 lít"><b>Rượu Mơ Xí Muội</b><span>Chua ngọt rõ vị, pha soda</span></a><a class="card" href="/ruou-man-hau"><img src="/assets/img/ruou-man-hau-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Mận Hậu 1 lít"><b>Rượu Mận Hậu</b><span>Chua thanh, hậu ngọt nhẹ</span></a><a class="card" href="/ruou-dau-tam"><img src="/assets/img/ruou-dau-tam-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Dâu Tằm 1 lít"><b>Rượu Dâu Tằm</b><span>Tím đậm, ngọt đậm hơn Mơ</span></a><a class="card" href="/ruou-men-la"><img src="/assets/img/ruou-men-la-nui-muong.webp" width="320" height="320" loading="lazy" alt="Rượu Men Lá 500ml"><b>Rượu Men Lá</b><span>Rượu gạo men lá, thơm thảo mộc</span></a></div>
 <p><a href="/#chon-goi">Xem bảng giá và chọn combo →</a> · <a href="/#dat-hang">Đặt hàng</a></p>
 </main>
 <footer><div class="in">
-<p><strong>Viet Distillery</strong> · Hộ kinh doanh Giá Trị Việt · MST 8445545820-001<br>Bán online, không đón khách trực tiếp<br>ĐT/Zalo: 0775 982 251 · contact@vietdistillery.com</p>
+<p><strong>Viet Distillery</strong> · Hộ kinh doanh Giá Trị Việt · MST 8445545820-001<br>Bán online, không đón khách trực tiếp<br>ĐT/Zalo: <a href="tel:0775982251">0775 982 251</a> · contact@vietdistillery.com</p>
 <p>Viet Distillery là nhà phân phối, không tự sản xuất rượu. Rượu Núi Mường do Doanh nghiệp tư nhân Thủy Phương (TP Lào Cai) sản xuất, giấy phép sản xuất số 85/GP-PKT.</p>
 <p>⚠️ Rượu có cồn. Không bán cho người dưới 18 tuổi. Đã uống rượu bia không lái xe. Uống có trách nhiệm.</p>
 <p><a href="/">Trang chủ</a> · <a href="/#chinh-sach">Chính sách mua hàng</a> · <a href="/en">English</a></p>
 </div></footer>
 <a class="zalo" href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','Zalo float mua-ruou-mo')">Zalo tư vấn</a>
+<a class="call" href="tel:0775982251">📞 Gọi 0775 982 251</a>
+<script id="vd-ga4-events">
+(function(){function ev(n,p){try{if(window.gtag)gtag('event',n,p)}catch(e){}}
+var P=function(){return location.pathname};
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('zalo.me')>-1)ev('zalo_click',{link_url:h,page_path:P()});
+else if(h.indexOf('tel:')===0)ev('phone_click',{link_url:h,page_path:P()});
+else if(h.indexOf('m.me/')>-1)ev('messenger_click',{page_path:P()});
+else if(h.indexOf('shopee.vn')>-1)ev('shopee_click',{page_path:P()});},true);
+var wo=window.open;window.open=function(u){try{if(String(u).indexOf('zalo.me')>-1)ev('zalo_click',{link_url:String(u),page_path:P()})}catch(e){}return wo.apply(window,arguments)};
+document.addEventListener('submit',function(e){ev('form_submit',{form_id:(e.target&&e.target.id)||'',page_path:P()});},true);
+})();
+</script>
 </body>
 </html>

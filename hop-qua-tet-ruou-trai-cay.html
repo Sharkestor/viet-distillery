@@ -130,6 +130,7 @@ p{margin-bottom:14px}
 .btn.alt{background:transparent;color:var(--clay);border:1px solid var(--clay)}
 .note{background:var(--cream);border-radius:8px;padding:14px 18px;font-size:14px;color:var(--text-muted);margin:18px 0}
 /* hero ngà ánh kim */
+.hero>*{min-width:0}
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:28px 0 12px}
 .hero-art{background:radial-gradient(120% 90% at 50% 30%,#FBF7EE 0%,#EFE6D2 70%,#E3D6BA 100%);border-radius:18px;padding:18px;border:1px solid var(--border);position:relative}
 .hero-art::after{content:"";position:absolute;inset:10px;border:1px solid rgba(195,169,86,.55);border-radius:12px;pointer-events:none}
@@ -202,6 +203,7 @@ footer{background:#3D2B1F;color:rgba(255,255,255,.75);padding:32px 24px;font-siz
 footer .in{max-width:1040px;margin:0 auto}
 footer a{color:#fff}
 .zalo{position:fixed;right:16px;bottom:16px;background:#0068FF;color:#fff;text-decoration:none;padding:12px 18px;border-radius:30px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:50}
+.call{position:fixed;left:16px;bottom:16px;background:#2E7D32;color:#fff;text-decoration:none;padding:12px 18px;border-radius:30px;font-weight:500;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:50}
 .hero>*,.split>*,.sets>*,.tiers>*,.story>*{min-width:0}
 .letter{max-width:760px;font-size:18px;color:var(--text-main)}
 .letter b{font-weight:500;color:var(--clay-dark)}
@@ -232,7 +234,7 @@ footer a{color:#fff}
 <body>
 <header class="top">
   <a href="/" class="logo"><img src="/assets/img/logo-emblem.png" alt="Viet Distillery" width="24" height="30">Viet.Distillery</a>
-  <nav aria-label="Menu"><a class="hide" href="/hop-qua-tet-ruou-trai-cay">Hộp quà Tết</a><a class="hide" href="/si-chai-ruou-thuy-tinh">Sỉ chai thủy tinh</a><a class="hide" href="/#chon-goi">Bảng giá</a><a class="cta" href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','Zalo header Hộp quà Tết rượu trái cây')">Zalo 0775 982 251</a></nav>
+  <nav aria-label="Menu"><a class="hide" href="/hop-qua-tet-ruou-trai-cay">Hộp quà Tết</a><a class="hide" href="/si-chai-ruou-thuy-tinh">Sỉ chai thủy tinh</a><a class="hide" href="/#chon-goi">Bảng giá</a><a class="hide" href="/kien-thuc">Kiến thức</a><a class="cta" href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','Zalo header Hộp quà Tết rượu trái cây')">Zalo 0775 982 251</a></nav>
 </header>
 <div class="age">Rượu có cồn, chỉ bán cho người từ 18 tuổi trở lên. Đã uống rượu bia, không lái xe.</div>
 <!-- ================= TRANG 1: QUÀ TẾT ================= -->
@@ -338,6 +340,7 @@ footer a{color:#fff}
     <div class="step"><h3>Nhận trong ngày</h3><p>Giao hỏa tốc trong TP.HCM. Chốt đơn trước 15h, nhận ngay trong ngày; sau 15h, shop giao hỏa tốc vào hôm sau.</p></div>
   </div>
 
+  <p class="note">Cần biếu nhiều nơi, muốn chai lớn hoặc gửi đi tỉnh? Xem <a href="/qua-tet-ruou-mo">quà Tết rượu mơ chai 1 lít</a>: bộ 2 chai, bộ 4 vị, giao toàn quốc, kèm túi giấy và thiệp.</p>
   <h2>Hỏi nhanh</h2>
   <details><summary>Shop có giao tỉnh không?</summary><p>Hiện shop chỉ giao hỏa tốc trong ngày tại TP.HCM. Nếu người nhận ở tỉnh khác, anh chị có thể đặt giao tới nhà mình rồi tự mang về.</p></details>
   <details><summary>Có in tên công ty lên hộp được không?</summary><p>Hộp không in riêng theo từng khách. Shop ghi tên công ty và lời cảm ơn lên thiệp “Gửi tặng” kèm theo mỗi hộp. Đặt số lượng nhiều, anh chị nhắn Zalo để nhận giá riêng.</p></details>
@@ -351,11 +354,24 @@ footer a{color:#fff}
 </section>
 
 <footer><div class="in">
-<p><strong>Viet Distillery</strong> · Hộ kinh doanh Giá Trị Việt · MST 8445545820-001<br>Bán online, không đón khách trực tiếp<br>ĐT/Zalo: 0775 982 251 · contact@vietdistillery.com</p>
+<p><strong>Viet Distillery</strong> · Hộ kinh doanh Giá Trị Việt · MST 8445545820-001<br>Bán online, không đón khách trực tiếp<br>ĐT/Zalo: <a href="tel:0775982251">0775 982 251</a> · contact@vietdistillery.com</p>
 <p>Viet Distillery là nhà phân phối, không tự sản xuất rượu. Rượu Xứ Mường chai thủy tinh 500ml do Công ty TNHH Thương mại và Sản xuất hàng nông sản Việt Nam (Văn Chấn, Lào Cai) sản xuất.</p>
 <p>⚠️ Rượu có cồn. Không bán cho người dưới 18 tuổi. Đã uống rượu bia không lái xe. Uống có trách nhiệm.</p>
 <p><a href="/">Trang chủ</a> · <a href="/#chinh-sach">Chính sách mua hàng</a> · <a href="/en">English</a></p>
 </div></footer>
 <a class="zalo" href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','Zalo float Hộp quà Tết rượu trái cây')">Zalo tư vấn</a>
+<a class="call" href="tel:0775982251">📞 Gọi 0775 982 251</a>
+<script id="vd-ga4-events">
+(function(){function ev(n,p){try{if(window.gtag)gtag('event',n,p)}catch(e){}}
+var P=function(){return location.pathname};
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('zalo.me')>-1)ev('zalo_click',{link_url:h,page_path:P()});
+else if(h.indexOf('tel:')===0)ev('phone_click',{link_url:h,page_path:P()});
+else if(h.indexOf('m.me/')>-1)ev('messenger_click',{page_path:P()});
+else if(h.indexOf('shopee.vn')>-1)ev('shopee_click',{page_path:P()});},true);
+var wo=window.open;window.open=function(u){try{if(String(u).indexOf('zalo.me')>-1)ev('zalo_click',{link_url:String(u),page_path:P()})}catch(e){}return wo.apply(window,arguments)};
+document.addEventListener('submit',function(e){ev('form_submit',{form_id:(e.target&&e.target.id)||'',page_path:P()});},true);
+})();
+</script>
 </body>
 </html>

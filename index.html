@@ -1529,7 +1529,7 @@
     <a href="/ruou-dau-tam">Rượu Dâu Tằm</a> ·
     <a href="/ruou-men-la">Rượu Men Lá</a> ·
     <a href="/ban-ruou-mo">Bán rượu mơ lẻ và sỉ</a> ·
-    <a href="/qua-tet-ruou-mo">Quà Tết rượu mơ</a> ·
+    <a href="/qua-tet-ruou-mo">Quà Tết rượu mơ</a> · <a href="/kien-thuc">Kiến thức rượu ngâm</a> ·
     <a href="/hop-qua-tet-ruou-trai-cay">Hộp quà Tết chai thủy tinh</a> ·
     <a href="/si-chai-ruou-thuy-tinh">Sỉ chai thủy tinh cho hộp quà</a>
   </p>
@@ -1963,7 +1963,7 @@
     <div>
       <img class="footer-logo" src="/assets/img/logo-viet-distillery.png" width="340" height="271" loading="lazy" alt="Viet Distillery">
       <p class="footer-desc">Nhà phân phối rượu ngâm trái cây Núi Mường (Lào Cai). Chúng tôi tuyển chọn, bạn thưởng thức.</p>
-      <p class="footer-legal"><strong>Hộ kinh doanh Giá Trị Việt</strong> · MST 8445545820-001<br>Bán online, không đón khách trực tiếp<br>ĐT/Zalo: 0775 982 251 · contact@vietdistillery.com</p>
+      <p class="footer-legal"><strong>Hộ kinh doanh Giá Trị Việt</strong> · MST 8445545820-001<br>Bán online, không đón khách trực tiếp<br>ĐT/Zalo: <a href="tel:0775982251">0775 982 251</a> · contact@vietdistillery.com</p>
       <p style="font-size:11px; color: rgba(255,255,255,0.4); line-height:1.6; margin-top:12px">⚠️ Rượu có cồn. Không bán cho người dưới 18 tuổi. Đã uống rượu bia không lái xe. Uống có trách nhiệm.</p>
     </div>
     <div class="footer-col">
@@ -2003,6 +2003,7 @@
 
 <!-- FLOATING BUTTONS -->
 <div class="float-buttons">
+  <a href="tel:0775982251" class="float-btn float-call" style="background:#2E7D32;color:#fff"><span class="float-icon">📞</span> Gọi ngay</a>
   <a href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','Zalo float')" class="float-btn float-zalo">
     <span class="float-icon">💬</span> Zalo tư vấn
   </a>
@@ -2253,7 +2254,7 @@
       showErr('Gửi đơn chưa được, có thể do mạng. Anh/chị bấm lại, hoặc nhắn Zalo 0775 982 251 kèm thông tin đơn giúp em. Thông tin đã điền vẫn còn nguyên.');
       return;
     }
-    track('Purchase', 'Website order', total);
+    track('Purchase', 'Website order', total); if(window.gtag)gtag('event','purchase',{currency:'VND',value:total,transaction_id:code});
     document.getElementById('orderForm').style.display = 'none';
     var done = document.getElementById('orderDone');
     document.getElementById('doneCode').textContent = 'Mã đơn: ' + code;
@@ -2339,6 +2340,18 @@
       msgs.appendChild(errDiv); msgs.scrollTop = msgs.scrollHeight;
     }
   }
+</script>
+<script id="vd-ga4-events">
+(function(){function ev(n,p){try{if(window.gtag)gtag('event',n,p)}catch(e){}}
+var P=function(){return location.pathname};
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('zalo.me')>-1)ev('zalo_click',{link_url:h,page_path:P()});
+else if(h.indexOf('tel:')===0)ev('phone_click',{link_url:h,page_path:P()});
+else if(h.indexOf('m.me/')>-1)ev('messenger_click',{page_path:P()});
+else if(h.indexOf('shopee.vn')>-1)ev('shopee_click',{page_path:P()});},true);
+var wo=window.open;window.open=function(u){try{if(String(u).indexOf('zalo.me')>-1)ev('zalo_click',{link_url:String(u),page_path:P()})}catch(e){}return wo.apply(window,arguments)};
+document.addEventListener('submit',function(e){ev('form_submit',{form_id:(e.target&&e.target.id)||'',page_path:P()});},true);
+})();
 </script>
 </body>
 </html>
