@@ -286,5 +286,17 @@ footer{margin-top:26px;text-align:center}
   });
 })();
 </script>
+<script id="vd-ga4-events">
+(function(){function ev(n,p){try{if(window.gtag)gtag('event',n,p)}catch(e){}}
+var P=function(){return location.pathname};
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('zalo.me')>-1)ev('zalo_click',{link_url:h,page_path:P()});
+else if(h.indexOf('tel:')===0)ev('phone_click',{link_url:h,page_path:P()});
+else if(h.indexOf('m.me/')>-1)ev('messenger_click',{page_path:P()});
+else if(h.indexOf('shopee.vn')>-1)ev('shopee_click',{page_path:P()});},true);
+var wo=window.open;window.open=function(u){try{if(String(u).indexOf('zalo.me')>-1)ev('zalo_click',{link_url:String(u),page_path:P()})}catch(e){}return wo.apply(window,arguments)};
+document.addEventListener('submit',function(e){ev('form_submit',{form_id:(e.target&&e.target.id)||'',page_path:P()});},true);
+})();
+</script>
 </body>
 </html>
