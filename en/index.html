@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Buy Vietnamese Apricot Liqueur (Rượu Mơ), from 110K ₫ | Viet Distillery</title>
-<meta name="description" content="Fruit-infused liquor from Northwest Vietnam, 16-20% ABV: Apricot, Plum, Salted Apricot, Mulberry, Herbal Leaf. 1L 139,000₫, from 2 bottles 129,000₫, from 10 bottles 110,000₫. Free shipping in Vietnam, inspect before you pay.">
+<title>Buy Vietnamese Apricot Liqueur in Ho Chi Minh City, 1L from 110K ₫ | Viet Distillery</title>
+<meta name="description" content="Where to buy Vietnamese fruit liqueur in Ho Chi Minh City: apricot, plum, salted apricot, mulberry, 16–19.5% ABV per label. 1L 139,000₫. Free delivery, next day in HCMC, 2–3 days nationwide. Order on the site or via Zalo.">
 <link rel="canonical" href="https://www.vietdistillery.com/en">
 <link rel="alternate" hreflang="vi" href="https://www.vietdistillery.com/">
 <link rel="alternate" hreflang="en" href="https://www.vietdistillery.com/en">
@@ -19,8 +19,8 @@
 <meta property="og:site_name" content="Viet Distillery">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://www.vietdistillery.com/en">
-<meta property="og:title" content="Vietnamese fruit liqueurs for good times with friends | Viet Distillery">
-<meta property="og:description" content="Apricot, Plum, Salted Apricot, Mulberry, Herbal Leaf. 16-20% ABV, aged 18 months. Free shipping in Vietnam, inspect before you pay.">
+<meta property="og:title" content="Buy Vietnamese Apricot Liqueur in Ho Chi Minh City, 1L from 110K ₫ | Viet Distillery">
+<meta property="og:description" content="Where to buy Vietnamese fruit liqueur in Ho Chi Minh City: apricot, plum, salted apricot, mulberry, 16–19.5% ABV per label. 1L 139,000₫. Free delivery, next day in HCMC, 2–3 days nationwide. Order on the site or via Zalo.">
 <meta property="og:image" content="https://www.vietdistillery.com/assets/img/og-viet-distillery.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -1948,6 +1948,7 @@
 
 <!-- FLOATING BUTTONS -->
 <div class="float-buttons">
+  <a href="tel:0775982251" class="float-btn float-call" style="background:#2E7D32;color:#fff"><span class="float-icon">📞</span> Call</a>
   <a href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','Zalo float')" class="float-btn float-zalo">
     <span class="float-icon">💬</span> Chat on Zalo
   </a>
@@ -2198,7 +2199,7 @@
       showErr('The order did not go through, possibly a network issue. Please try again or message Zalo 0775 982 251 with your order. Your details are still filled in.');
       return;
     }
-    track('Purchase', 'Website order', total);
+    track('Purchase', 'Website order', total); if(window.gtag)gtag('event','purchase',{currency:'VND',value:total,transaction_id:code});
     document.getElementById('orderForm').style.display = 'none';
     var done = document.getElementById('orderDone');
     document.getElementById('doneCode').textContent = 'Order code: ' + code;
@@ -2278,6 +2279,18 @@
       msgs.appendChild(errDiv); msgs.scrollTop = msgs.scrollHeight;
     }
   }
+</script>
+<script id="vd-ga4-events">
+(function(){function ev(n,p){try{if(window.gtag)gtag('event',n,p)}catch(e){}}
+var P=function(){return location.pathname};
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('zalo.me')>-1)ev('zalo_click',{link_url:h,page_path:P()});
+else if(h.indexOf('tel:')===0)ev('phone_click',{link_url:h,page_path:P()});
+else if(h.indexOf('m.me/')>-1)ev('messenger_click',{page_path:P()});
+else if(h.indexOf('shopee.vn')>-1)ev('shopee_click',{page_path:P()});},true);
+var wo=window.open;window.open=function(u){try{if(String(u).indexOf('zalo.me')>-1)ev('zalo_click',{link_url:String(u),page_path:P()})}catch(e){}return wo.apply(window,arguments)};
+document.addEventListener('submit',function(e){ev('form_submit',{form_id:(e.target&&e.target.id)||'',page_path:P()});},true);
+})();
 </script>
 </body>
 </html>
