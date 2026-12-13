@@ -24,5 +24,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/hop-qua-tet-ruou-trai-cay",
+      "destination": "/qua-tet-ruou-mo",
+      "permanent": true
+    },
+    {
+      "source": "/si-chai-ruou-thuy-tinh",
+      "destination": "/ban-ruou-mo",
+      "permanent": true
+    }
   ]
 }
