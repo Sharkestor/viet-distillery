@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.vietdistillery.com/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.vietdistillery.com/"/>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://www.vietdistillery.com/ban-ruou-mo</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -122,5 +122,10 @@
     <loc>https://www.vietdistillery.com/gia-ruou-mo</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.vietdistillery.com/si-ruou-mo</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

@@ -301,8 +301,8 @@
       <img src="/assets/img/goi-4-lit-du-4-vi.webp" alt="Bộ thử đủ 4 vị" style="border-radius:12px" loading="lazy">
       <div class="steps" style="grid-template-columns:1fr">
         <div><b>Chọn số bộ</b><br>Mỗi bộ 4 chai 1L, mỗi vị một chai.</div>
-        <div><b>Điền thông tin giao hàng</b><br>Bên em nhắn Zalo hoặc gọi xác nhận trước khi gửi.</div>
-        <div><b>Nhận hàng, kiểm, rồi trả</b><br>Trả tiền mặt cho shipper, hoặc quét QR chuyển khoản ngay khi đặt.</div>
+        <div><b>Nhắn Zalo hoặc gọi</b><br>Báo số bộ và địa chỉ, bên em xác nhận trước khi gửi.</div>
+        <div><b>Nhận hàng, kiểm, rồi trả</b><br>Mở kiện kiểm hàng rồi mới thanh toán.</div>
       </div>
     </div>
     <div>
@@ -316,49 +316,17 @@
         <label><input type="radio" name="bo" value="2">2 bộ (8 chai)</label>
         <label><input type="radio" name="bo" value="3">3 bộ (12 chai)</label>
       </div>
-      <form class="order" id="orderForm" onsubmit="submitOrder(event)" novalidate>
-        <div class="err" id="orderErr"></div>
-        <div class="row2">
-          <div class="fg"><label for="oName">Tên người nhận *</label><input id="oName" autocomplete="name" placeholder="VD: Nguyễn Văn An"></div>
-          <div class="fg"><label for="oPhone">Số điện thoại *</label><input id="oPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="VD: 0909 123 456"></div>
-        </div>
-        <div class="fg"><label for="oAddr">Số nhà, tên đường *</label><input id="oAddr" autocomplete="street-address" placeholder="VD: 12 Nguyễn Thị Thập"></div>
-        <div class="row2">
-          <div class="fg"><label for="oWard">Phường / Xã *</label><input id="oWard" placeholder="VD: Tân Hưng"></div>
-          <div class="fg"><label for="oProv">Tỉnh / Thành phố *</label><input id="oProv" value="TP. Hồ Chí Minh"></div>
-        </div>
-        <div class="fg"><label for="oNote">Ghi chú (đổi vị, giờ nhận...)</label><textarea id="oNote" placeholder="VD: đổi Dâu Tằm thành Mơ, giao giờ hành chính"></textarea></div>
-        <div class="pay"><strong>Thanh toán:</strong>
-          <label class="payopt"><input type="radio" name="oPay" value="COD" checked> <span><b>Trả khi nhận hàng (COD)</b>: mở ra kiểm rồi mới trả tiền cho shipper.</span></label>
-          <label class="payopt"><input type="radio" name="oPay" value="QR"> <span><b>Chuyển khoản qua mã QR</b> ngay sau khi gửi đơn. Đơn 3 bộ (12 chai) thanh toán theo cách này.</span></label>
-        </div>
-        <label class="age"><input type="checkbox" id="oAge"> Tôi xác nhận người nhận đã đủ 18 tuổi. Đã uống rượu bia thì không lái xe.</label>
-        <button class="btn" id="btnOrder" type="submit" style="width:100%">Gửi đơn bộ thử 4 vị →</button>
-        <p class="small">Thông tin chỉ dùng để giao hàng. Cần hỏi trước? <a href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','LP Zalo truoc dat')">Nhắn Zalo</a>. Muốn chọn số chai khác: <a href="/#chon-goi" onclick="vdTrack(null,'LP -> home combo')">xem bảng giá đầy đủ</a>.</p>
-      </form>
-      <div class="done" id="orderDone">
-        <h3>Cảm ơn anh/chị, đơn đã gửi!</h3>
-        <div class="code" id="doneCode"></div>
-        <p id="doneSummary"></p>
-        <div class="qr-box" id="doneQR">
-          <p style="font-weight:600;margin-bottom:8px">Quét mã để chuyển khoản</p>
-          <img id="qrImg" alt="Mã QR chuyển khoản Viet Distillery">
-          <div class="qr-row"><span>Ngân hàng</span><b>BIDV</b></div>
-          <div class="qr-row"><span>Số tài khoản</span><b id="qrAcc"></b></div>
-          <div class="qr-row"><span>Chủ tài khoản</span><b id="qrName"></b></div>
-          <div class="qr-row"><span>Số tiền</span><b id="qrAmt"></b></div>
-          <div class="qr-row"><span>Nội dung</span><b id="qrInfo"></b></div>
-          <p class="small" style="margin:10px 0">Mã QR đã điền sẵn số tiền và mã đơn. Chuyển xong bấm nút dưới để nhắn Zalo, bên em kiểm tiền về rồi xác nhận.</p>
-          <button type="button" class="btn-paid" onclick="paidQR()">Em đã chuyển khoản, nhắn Zalo xác nhận</button>
-        </div>
-        <p>Bên em sẽ nhắn Zalo hoặc gọi số <strong id="donePhone"></strong> để xác nhận đơn trong ngày.</p>
-        <a href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','LP Zalo sau dat')" class="btn-zalo">Lưu Zalo shop: nhận cách uống từng vị</a>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px">
+        <a class="btn" href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','LP Zalo dat bo thu')" style="text-align:center">Nhắn Zalo đặt bộ thử 4 vị</a>
+        <a class="btn-ghost" href="tel:0775982251" style="text-align:center">Gọi 0775 982 251</a>
+        <p class="small">Nhắn số bộ, tên, số điện thoại và địa chỉ giao. Bên em xác nhận đơn và báo thời gian giao. Chỉ bán cho người từ 18 tuổi trở lên.</p>
       </div>
+      <div hidden aria-hidden="true" style="display:none"><form id="orderForm"></form><div id="orderErr"></div><input id="oName"><input id="oPhone"><input id="oAddr"><input id="oWard"><input id="oProv"><input id="oNote"><input id="oAge"><button id="btnOrder"></button><div id="orderDone"></div><div id="doneCode"></div><div id="doneSummary"></div><div id="doneQR"></div><img id="qrImg" alt=""><div id="qrAcc"></div><div id="qrName"></div><div id="qrAmt"></div><div id="qrInfo"></div><div id="donePhone"></div></div>
     </div>
   </div>
 
   <div class="faq" style="margin-top:30px">
-    <details><summary>Muốn đổi vị trong bộ được không?</summary><p>Được. Ghi vào ô Ghi chú, ví dụ "đổi Dâu Tằm thành Mơ". Giá không đổi.</p></details>
+    <details><summary>Muốn đổi vị trong bộ được không?</summary><p>Được. Nhắn Zalo cho shop, ví dụ "đổi Dâu Tằm thành Mơ". Giá không đổi.</p></details>
     <details><summary>Vị nào dễ uống nhất cho người mới?</summary><p>Mơ: ngọt dịu. Thích chua rõ thì Xí Muội, chua thanh thì Mận Hậu, ngọt đậm thì Dâu Tằm.</p></details>
     <details><summary>Ship bao lâu?</summary><p>TP.HCM chốt trước 15h nhận ngày mai, sau 15h nhận ngày mốt. Hỏa tốc trong ngày 30.000đ (chốt trước 18h). Tỉnh khác 2–3 ngày.</p></details>
     <details><summary>Ai sản xuất?</summary><p>Rượu Núi Mường của DNTN Thủy Phương (TP Lào Cai), giấy phép 85/GP-PKT. Dâu Tằm là Rượu Dâu Việt Thành của HTX Việt Thành (Yên Bái). Viet Distillery là nhà phân phối, không tự nấu.</p></details>
