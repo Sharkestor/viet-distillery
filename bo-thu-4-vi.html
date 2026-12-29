@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bộ thử 4 vị rượu ngâm Núi Mường 516.000đ | Viet Distillery</title>
-<meta name="description" content="Bộ thử đủ 4 vị rượu ngâm Núi Mường: Mơ, Mận Hậu, Mơ Xí Muội, Dâu Tằm. Có tem thuế, giấy phép sản xuất, phiếu kiểm nghiệm. Free ship, kiểm hàng rồi mới trả tiền.">
+<meta name="description" content="Bộ thử đủ 4 vị rượu ngâm Núi Mường: Mơ, Mận Hậu, Mơ Xí Muội, Dâu Tằm. Có tem thuế, giấy phép sản xuất, phiếu kiểm nghiệm. Kiểm hàng rồi mới trả tiền.">
 <!-- LP đo lường riêng: không index để số liệu chỉ đến từ link mình chủ động gửi. Muốn lên Google thì đổi thành index,follow -->
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://www.vietdistillery.com/bo-thu-4-vi">
 <meta property="og:title" content="Bộ thử 4 vị rượu ngâm Núi Mường | Viet Distillery">
-<meta property="og:description" content="Uống đủ 4 vị, lần sau lấy đúng vị mình thích. Free ship, kiểm hàng rồi mới trả tiền.">
+<meta property="og:description" content="Uống đủ 4 vị, lần sau lấy đúng vị mình thích. Kiểm hàng rồi mới trả tiền.">
 <meta property="og:image" content="https://www.vietdistillery.com/assets/img/goi-4-lit-du-4-vi.webp">
 <meta property="og:url" content="https://www.vietdistillery.com/bo-thu-4-vi">
 <meta name="theme-color" content="#5C2E18">
@@ -278,7 +278,7 @@
   <div class="levers">
     <div><b>Kiểm rồi mới trả tiền</b>Mở thùng, xem chai, xem tem. Không đúng mô tả thì trả lại shipper, không mất đồng nào.</div>
     <div><b>Chai lỗi đổi trong 48 giờ</b>Rò rỉ, sai vị, thiếu chai: gửi ảnh qua Zalo, bên em đổi chai mới, chịu phí gửi.</div>
-    <div><b>Free ship cả bộ</b>Chai 1L nhựa PET, gửi xa không lo vỡ.</div>
+    <div><b>Giao toàn quốc</b>Chai 1L nhựa PET, gửi xa không lo vỡ.</div>
   </div>
 </div></section>
 
@@ -310,7 +310,7 @@
       <h2>Bộ thử đủ 4 vị</h2>
       <p>Mơ, Mận Hậu, Xí Muội, Dâu Tằm. Mỗi vị một chai 1L. Uống hết một vòng, lần sau anh chị lấy đúng vị mình thích.</p>
       <div class="price" id="lpTotal">516.000đ</div>
-      <p class="small" id="lpUnit">129.000đ/chai theo bảng chiết khấu số lượng · free ship · kiểm rồi mới trả tiền</p>
+      <p class="small" id="lpUnit">129.000đ/chai theo bảng chiết khấu số lượng · kiểm rồi mới trả tiền</p>
       <div class="qty" id="qty">
         <label class="on"><input type="radio" name="bo" value="1" checked>1 bộ (4 chai)</label>
         <label><input type="radio" name="bo" value="2">2 bộ (8 chai)</label>
@@ -386,7 +386,7 @@
   function renderPrice(){
     var c=bo()*4;
     document.getElementById('lpTotal').textContent=vnd(total());
-    document.getElementById('lpUnit').textContent=vnd(tierPrice(c))+'/chai theo bảng chiết khấu số lượng · '+c+' chai · free ship'+(c>=10?' · chuyển khoản trước':' · kiểm rồi mới trả tiền');
+    document.getElementById('lpUnit').textContent=vnd(tierPrice(c))+'/chai theo bảng chiết khấu số lượng · '+c+' chai'+(c>=10?' · chuyển khoản trước':' · kiểm rồi mới trả tiền');
     document.querySelectorAll('#qty label').forEach(function(l){ l.classList.toggle('on', l.querySelector('input').checked); });
   }
   document.querySelectorAll('input[name="bo"]').forEach(function(r){ r.addEventListener('change', function(){ renderPrice(); track('AddToCart','Bo thu 4 vi x'+bo(), total()); }); });
@@ -419,7 +419,7 @@
     try{
       await fetch(LEAD_ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify({
         name:name, phone:phone, type:'🛒 ĐƠN LP BỘ THỬ 4 VỊ · '+code,
-        note:items+' | Tổng '+vnd(amt)+(pay==='QR'?' (CHUYỂN KHOẢN QR, free ship)':' (COD, free ship)')+' | Giao: '+fullAddr+(note?' | Ghi chú: '+note:'')+' | Nguồn: '+srcText(),
+        note:items+' | Tổng '+vnd(amt)+(pay==='QR'?' (CHUYỂN KHOẢN QR)':' (COD)')+' | Giao: '+fullAddr+(note?' | Ghi chú: '+note:'')+' | Nguồn: '+srcText(),
         lang:'vi', source:'lp-bo-thu-4-vi'})});
       sent=true;
     }catch(e){}
