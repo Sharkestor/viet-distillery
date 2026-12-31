@@ -317,8 +317,8 @@
         <label><input type="radio" name="bo" value="3">3 bộ (12 chai)</label>
       </div>
       <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px">
-        <a class="btn" href="https://zalo.me/0775982251" target="_blank" rel="noopener" onclick="vdTrack('Lead','LP Zalo dat bo thu')" style="text-align:center">Nhắn Zalo đặt bộ thử 4 vị</a>
-        <a class="btn-ghost" href="tel:0775982251" style="text-align:center">Gọi 0775 982 251</a>
+        <a class="btn" href="https://zalo.me/0966788601" target="_blank" rel="noopener" onclick="vdTrack('Lead','LP Zalo dat bo thu')" style="text-align:center">Nhắn Zalo đặt bộ thử 4 vị</a>
+        <a class="btn-ghost" href="tel:0966788601" style="text-align:center">Gọi 0966 788 601</a>
         <p class="small">Nhắn số bộ, tên, số điện thoại và địa chỉ giao. Bên em xác nhận đơn và báo thời gian giao. Chỉ bán cho người từ 18 tuổi trở lên.</p>
       </div>
       <div hidden aria-hidden="true" style="display:none"><form id="orderForm"></form><div id="orderErr"></div><input id="oName"><input id="oPhone"><input id="oAddr"><input id="oWard"><input id="oProv"><input id="oNote"><input id="oAge"><button id="btnOrder"></button><div id="orderDone"></div><div id="doneCode"></div><div id="doneSummary"></div><div id="doneQR"></div><img id="qrImg" alt=""><div id="qrAcc"></div><div id="qrName"></div><div id="qrAmt"></div><div id="qrInfo"></div><div id="donePhone"></div></div>
@@ -336,7 +336,7 @@
 
 <footer><div class="wrap">
   <p>⚠️ Rượu có cồn. Không bán cho người dưới 18 tuổi. Đã uống rượu bia không lái xe.</p>
-  <p>Viet Distillery · Hộ kinh doanh Giá Trị Việt · MST 8445545820-001 · Zalo 0775 982 251 · contact@vietdistillery.com</p>
+  <p>Viet Distillery · Hộ kinh doanh Giá Trị Việt · MST 8445545820-001 · Zalo 0966 788 601 · contact@vietdistillery.com</p>
   <p><a href="/">Trang chủ vietdistillery.com</a> · <a href="/#chinh-sach">Chính sách mua hàng</a></p>
 </div></footer>
 <a class="btn btn-sm float" href="#dat-hang" onclick="vdTrack(null,'LP float dat hang')">Đặt bộ thử</a>
@@ -434,7 +434,7 @@
       sent=true;
     }catch(e){}
     btn.disabled=false; btn.textContent='Gửi đơn bộ thử 4 vị →';
-    if(!sent){ showErr('Gửi đơn chưa được, có thể do mạng. Anh/chị bấm lại, hoặc nhắn Zalo 0775 982 251 giúp em.'); return; }
+    if(!sent){ showErr('Gửi đơn chưa được, có thể do mạng. Anh/chị bấm lại, hoặc nhắn Zalo 0966 788 601 giúp em.'); return; }
     track('Purchase','LP bo thu 4 vi x'+n, amt);
     document.getElementById('orderForm').style.display='none';
     document.getElementById('qty').style.display='none';
@@ -455,7 +455,7 @@
     var m='Em đã chuyển khoản đơn '+payState.code+', số tiền '+vnd(payState.amount)+'.';
     try{ navigator.clipboard.writeText(m); alert('Đã sao chép nội dung. Dán vào khung chat Zalo rồi gửi giúp em nhé.'); }catch(e){}
     vdTrack('Lead','LP da chuyen khoan QR');
-    window.open('https://zalo.me/0775982251','_blank');
+    window.open('https://zalo.me/0966788601','_blank');
   }
   renderPrice();
 </script>
