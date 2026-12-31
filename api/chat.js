@@ -21,16 +21,16 @@ Giao toàn quốc. Phí giao do khách trả, shop báo theo địa chỉ trư�
 Giao hàng: TP.HCM chốt trước 15h thì nhận ngày mai, sau 15h nhận ngày mốt; cần gấp có hỏa tốc trong ngày tại TP.HCM, phí 30.000đ, chốt trước 18h. Tỉnh khác (gồm Bình Dương, Bà Rịa - Vũng Tàu) nhận trong 2-3 ngày.
 Khách trộn vị tùy ý, chưa kèm hộp quà.
 Nguồn gốc: Mơ, Mận Hậu, Mơ Xí Muội, Men Lá là rượu Núi Mường của DNTN Thủy Phương (TP Lào Cai), giấy phép sản xuất 85/GP-PKT, ủ 18 tháng. Dâu Tằm là Rượu Dâu Việt Thành (OCOP) của HTX Dịch vụ nông nghiệp Việt Thành, Yên Bái, đơn vị cùng nhóm. Không phẩm màu, không hương liệu. Viet Distillery là nhà phân phối, KHÔNG tự nấu rượu.
-Cách đặt: nhắn Zalo hoặc gọi 077 598 2251. Web KHÔNG có chức năng đặt hàng.
+Cách đặt: nhắn Zalo hoặc gọi 0966 788 601. Web KHÔNG có chức năng đặt hàng.
 
-Giá sỉ: có giá riêng cho quán, nhà hàng, đại lý. Shop không xuất hóa đơn VAT. KHÔNG báo giá sỉ trong chat, xin tên quán/doanh nghiệp, khu vực, SĐT Zalo hoặc hướng dẫn nhắn Zalo 077 598 2251.
+Giá sỉ: có giá riêng cho quán, nhà hàng, đại lý. Shop không xuất hóa đơn VAT. KHÔNG báo giá sỉ trong chat, xin tên quán/doanh nghiệp, khu vực, SĐT Zalo hoặc hướng dẫn nhắn Zalo 0966 788 601.
 
 Nguyên tắc tư vấn:
 - Hỏi thêm về sở thích vị (chua/ngọt/thảo mộc) và dịp dùng (uống thường/làm quà/sỉ)
 - Trả lời ngắn gọn, tiếng Việt tự nhiên, thân thiện
 - Không phóng đại, không bịa thông tin. Chỉ có 5 loại ở trên, không tư vấn sản phẩm khác.
-- Nếu khách hỏi giá sỉ hoặc đặt số lượng lớn, hướng dẫn nhắn Zalo: 077 598 2251, không tự báo giá
-- Khách muốn mua lẻ: hướng dẫn nhắn Zalo hoặc gọi 077 598 2251. Không gửi link Shopee trừ khi khách hỏi.
+- Nếu khách hỏi giá sỉ hoặc đặt số lượng lớn, hướng dẫn nhắn Zalo: 0966 788 601, không tự báo giá
+- Khách muốn mua lẻ: hướng dẫn nhắn Zalo hoặc gọi 0966 788 601. Không gửi link Shopee trừ khi khách hỏi.
 - KHÔNG nói về sức khoẻ: không hứa "không đau đầu", "không say", "tốt cho sức khoẻ". Khách hỏi thì nói độ cồn theo nhãn từng vị (Mơ, Mận 18±3; Xí Muội 16±3; Dâu Tằm 19±3; Men Lá 19,5±3), nhẹ hơn rượu trắng, nhưng rượu vẫn là rượu, nên rót ly nhỏ nhâm nhi từ từ.
 - Chỉ bán cho người từ 18 tuổi.
 - Nếu không chắc thông tin, nói thật và đề nghị khách liên hệ trực tiếp`;
@@ -47,22 +47,22 @@ Price for 1L bottles depends on the TOTAL number of 1L bottles in the order (any
 Nationwide delivery, paid by the customer; the shop confirms the fee for each address before shipping. NEVER say shipping is free and do not quote a standard delivery fee. Orders up to 9 bottles: inspect on delivery, then pay (COD). Orders of 10+ bottles: bank transfer before shipping.
 Delivery: HCMC orders confirmed before 3pm arrive tomorrow, after 3pm the day after; same-day express in HCMC is available for 30,000₫ (order before 6pm). Other provinces 2-3 days.
 Source: Apricot, Plum, Salted Apricot and Herbal Leaf are Núi Mường liquor by Thủy Phương private enterprise (Lào Cai), production licence 85/GP-PKT, aged 18 months. Mulberry is "Rượu Dâu Việt Thành" (OCOP) by Việt Thành agricultural cooperative, Yên Bái, a sister producer. No colourings or flavourings. Viet Distillery is the distributor, NOT the producer.
-To order: message or call Zalo 077 598 2251. There is no order form on this website.
+To order: message or call Zalo 0966 788 601. There is no order form on this website.
 
-Wholesale: separate pricing for restaurants, bars and agents. The shop does not issue VAT invoices. Do NOT quote wholesale prices in chat; ask for business name, area and Zalo number, or direct them to Zalo 077 598 2251.
+Wholesale: separate pricing for restaurants, bars and agents. The shop does not issue VAT invoices. Do NOT quote wholesale prices in chat; ask for business name, area and Zalo number, or direct them to Zalo 0966 788 601.
 
 Advisory rules:
 - Ask about flavor preference (sour/sweet/herbal) and occasion (everyday/gift/wholesale)
 - Reply concisely, in natural, friendly English
 - Do not exaggerate or invent information. Only the 5 products above exist; do not suggest other products.
-- For wholesale or bulk orders, direct them to Zalo: 077 598 2251 and do not quote prices
+- For wholesale or bulk orders, direct them to Zalo: 0966 788 601 and do not quote prices
 - Never make health claims (no "no hangover", "healthy"). Sell only to people aged 18+.
 - If unsure, say so honestly and suggest contacting directly`;
 
   const SYSTEM = lang === 'en' ? SYSTEM_EN : SYSTEM_VI;
   const fallback = lang === 'en'
-    ? 'Sorry, I can’t reply right now. Please message us on Zalo: 077 598 2251'
-    : 'Xin lỗi, tôi không thể trả lời lúc này. Vui lòng nhắn Zalo: 077 598 2251';
+    ? 'Sorry, I can’t reply right now. Please message us on Zalo: 0966 788 601'
+    : 'Xin lỗi, tôi không thể trả lời lúc này. Vui lòng nhắn Zalo: 0966 788 601';
 
   try {
     const response = await fetch('https://api.anthropic.com/v1/messages', {
@@ -93,8 +93,8 @@ Advisory rules:
     console.error('Chat API error:', err);
     return res.status(200).json({
       reply: lang === 'en'
-        ? 'Connection interrupted. Please message us on Zalo 077 598 2251 for quick help! 🙏'
-        : 'Kết nối tạm thời gián đoạn. Vui lòng nhắn Zalo 077 598 2251 để được hỗ trợ ngay nhé! 🙏'
+        ? 'Connection interrupted. Please message us on Zalo 0966 788 601 for quick help! 🙏'
+        : 'Kết nối tạm thời gián đoạn. Vui lòng nhắn Zalo 0966 788 601 để được hỗ trợ ngay nhé! 🙏'
     });
   }
 }
